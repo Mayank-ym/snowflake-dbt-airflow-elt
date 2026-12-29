@@ -1,0 +1,7 @@
+snapshots:
+  - name: customer_snapshot
+    relation: source('tpch', 'customer')
+    config:
+      unique_key: c_custkey
+      strategy: check
+      check_cols: ['c_address', 'c_phone', 'c_mktsegment']
